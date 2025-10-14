@@ -8,7 +8,7 @@
 - 🎓 **Computer Science Graduate** from Faculty of Computers and Artificial Intelligence, Fayoum University (2024)
 - 👨‍💻 **Backend Developer** with 2+ years of experience building scalable web applications and APIs
 - 🚀 Currently working as **Backend Developer at AlexApps**, specializing in .NET technologies
-- 💡 Passionate about **Clean Architecture**, **System Design**, and **Performance Optimization**
+- 💡 Passionate about **Cloud computing**, **System Design**, and **Performance Optimization**
 - 🌱 Continuously learning and exploring new technologies in backend development
 
 **Fun Fact**: I enjoy turning complex problems into elegant, maintainable solutions that deliver real value.
