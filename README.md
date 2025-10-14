@@ -1,5 +1,5 @@
 👋 Hi, I'm Yousef Ali!  
-### Software Engineer | Backend Specialist | Clean Code Advocate
+### Full Stack Software Engineer | Backend Specialist | Lifelong Learner
 
 ---
 
@@ -39,16 +39,16 @@
 
 AI Rassi is a leading company in Saudi Arabia specializing in artificial trees and wood-based decorative products. Developed a comprehensive e-commerce and corporate web platform to showcase product catalogs, enable customer orders, and serve as the brand's digital storefront.
 
-**Technologies:** REST APIs, .NET Core, Clean Architecture, SQL Server, Entity Framework, React, Docker
+**Technologies:** REST APIs, .NET Core, Clean Architecture, SQL Server, Entity Framework, Docker
 
 ---
 
-### Suffrah - Digital Transformation Platform for Restaurants
+### Sufrah - Digital Transformation Platform for Restaurants
 **October 2024 - Present | AlexApps**
 
-Suffrah is a unified digital platform that helps restaurants transition into the digital world. Enables restaurants to launch branded apps and websites, manage orders, menus, and deliveries without requiring in-house development teams.
+Sufrah is a unified digital platform that helps restaurants transition into the digital world. Enables restaurants to launch branded apps and websites, manage orders, menus, and deliveries without requiring in-house development teams.
 
-**Technologies:** REST APIs, .NET Core, ABP Framework, Multi-tenant Architecture, SQL Server, Git & GitHub, Docker, React, SignalR
+**Technologies:** REST APIs, .NET Core, ABP Framework, Multi-tenant Architecture, SQL Server, Git & GitHub, Docker, SignalR
 
 ---
 
