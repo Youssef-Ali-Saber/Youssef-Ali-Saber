@@ -32,6 +32,35 @@
 
 ---
 
+## 🚀 Featured Projects
+
+### AI Rassi - Industrial/Decorative Trees E-Commerce Platform
+**July 2025 - Present | AlexApps**
+
+AI Rassi is a leading company in Saudi Arabia specializing in artificial trees and wood-based decorative products. Developed a comprehensive e-commerce and corporate web platform to showcase product catalogs, enable customer orders, and serve as the brand's digital storefront.
+
+**Technologies:** REST APIs, .NET Core, Clean Architecture, SQL Server, Entity Framework, React, Docker
+
+---
+
+### Suffrah - Digital Transformation Platform for Restaurants
+**October 2024 - Present | AlexApps**
+
+Suffrah is a unified digital platform that helps restaurants transition into the digital world. Enables restaurants to launch branded apps and websites, manage orders, menus, and deliveries without requiring in-house development teams.
+
+**Technologies:** REST APIs, .NET Core, ABP Framework, Multi-tenant Architecture, SQL Server, Git & GitHub, Docker, React, SignalR
+
+---
+
+### Campus Pay - Mobile Wallet Application
+**Graduation Project**
+
+- **ASP.NET Core 8** • **Clean Architecture** • **JWT Authentication** • **Stripe Payments**
+- Developed university mobile wallet with real-time chat and secure payment features
+- Implemented Repository Pattern, Unit of Work, and deployed on MonsterAsp.net
+
+---
+
 ## 🛠️ Tech Stack
 
 ### **Backend & APIs**
@@ -50,6 +79,7 @@
 ![Design Patterns](https://img.shields.io/badge/-Design%20Patterns-512BD4)
 ![Repository Pattern](https://img.shields.io/badge/-Repository%20Pattern-512BD4)
 ![Unit of Work](https://img.shields.io/badge/-Unit%20of%20Work-512BD4)
+![Multi-Tenant](https://img.shields.io/badge/-Multi--Tenant-512BD4)
 
 ### **Databases**
 ![SQL Server](https://img.shields.io/badge/-SQL%20Server-CC2927?logo=microsoft-sql-server&logoColor=white)
@@ -66,30 +96,11 @@
 ![Azure](https://img.shields.io/badge/-Azure-0078D4?logo=microsoft-azure&logoColor=white)
 ![Postman](https://img.shields.io/badge/-Postman-FF6C37?logo=postman&logoColor=white)
 
-### **Frontend & Mobile**
+### **Frontend**
 ![React](https://img.shields.io/badge/-React-61DAFB?logo=react&logoColor=black)
 ![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?logo=javascript&logoColor=black)
 ![HTML5](https://img.shields.io/badge/-HTML5-E34F26?logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/-CSS3-1572B6?logo=css3&logoColor=white)
-
----
-
-## 🚀 Featured Projects
-
-### [Campus Pay](https://github.com/Youssef-Ali-Saber/CampusPay-Backend) - Mobile Wallet Application
-- **ASP.NET Core 8** • **Clean Architecture** • **JWT Authentication** • **Stripe Payments**
-- Developed university mobile wallet with real-time chat and secure payment features
-- Implemented Repository Pattern, Unit of Work, and deployed on MonsterAsp.net
-
-### [Educational Platform](https://github.com/Youssef-Ali-Saber/Educational-Platform-API) - Self-Developed
-- **ASP.NET Core 8** • **Onion Architecture** • **Redis Caching** • **SignalR**
-- Built comprehensive educational platform with real-time features and secure payments
-- Integrated Swagger UI, AutoMapper, and custom error handling middleware
-
-### [E-Book Store](https://github.com/Youssef-Ali-Saber/E-BookStore) - E-Commerce Platform
-- **ASP.NET MVC** • **N-Tier Architecture** • **Stripe Integration** • **SQL Server**
-- Created scalable e-commerce platform for digital books with async programming
-- Deployed on MonsterAsp.net with production-ready reliability
 
 ---
 
@@ -108,13 +119,4 @@
   <a href="tel:+201121518045">
     <img src="https://img.shields.io/badge/Phone-25D366?logo=whatsapp&logoColor=white&style=for-the-badge" alt="Phone">
   </a>
-</div>
-
----
-
-## 📊 GitHub Stats
-
-<div align="center">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=Youssef-Ali-Saber&show_icons=true&theme=radical&hide_border=true" />
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Youssef-Ali-Saber&layout=compact&theme=radical&hide_border=true" />
 </div>
